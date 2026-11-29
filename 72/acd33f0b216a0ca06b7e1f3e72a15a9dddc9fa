@@ -2,3 +2,4 @@ BUILD: openscad-2026.11-RC1-11-g72acd33f0
 system: rolling
 date: Sun Nov 29 06:57:45 AM CET 2026
 tasks: configure build install
+SUCCESS
