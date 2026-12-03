@@ -1,4 +1,4 @@
 BUILD: openscad-2026.11-RC1-39-g40f83a659
 system: rolling
 date: Thu Dec  3 07:36:28 AM CET 2026
-tasks: configure build[incomplete]
+tasks: configure build install[incomplete]
