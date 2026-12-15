@@ -2,4 +2,4 @@ BUILD: openscad-2026.11-RC1-72-gbd45a510d
 system: 2b475de30da0cc589c771b79c44ba714dc18b831
 tool: 9b33a6518e645d3cccf35fbe945830a350dcaae8
 date: Tue Dec 15 07:54:49 AM CET 2026
-tasks: configure[incomplete]
+tasks: configure build[incomplete]
